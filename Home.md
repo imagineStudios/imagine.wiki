@@ -1,0 +1,1 @@
+Imagine is currently in Alpha state. For stable releases use branch Pre-Object or even the legacy imaging repo.
